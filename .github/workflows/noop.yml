@@ -1,0 +1,19 @@
+# Placeholder workflow file
+# This file ensures the .github/workflows directory is tracked by git
+# You can add CI/CD workflows here in the future
+
+name: Noop
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Placeholder
+        run: echo "Add your CI/CD workflows here"
+

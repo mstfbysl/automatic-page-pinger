@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Automatic Page Pinger</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>Automatic Page Pinger</h1>
+    <p class="subtitle">Automatically ping pages at regular intervals</p>
+  </div>
+  
+  <div class="add-url-container">
+    <div class="form-group">
+      <label for="new-title">Page Title</label>
+      <input id="new-title" type="text" placeholder="Enter page title" />
+    </div>
+    <div class="form-group">
+      <label for="new-url">Page URL</label>
+      <input id="new-url" type="text" placeholder="https://example.com/page.html" />
+    </div>
+    <div class="form-group">
+      <label for="new-interval">Ping Interval</label>
+      <select id="new-interval">
+        <option value="1">1 Minute</option>
+        <option value="5">5 Minutes</option>
+        <option value="10">10 Minutes</option>
+        <option value="15">15 Minutes</option>
+        <option value="30">30 Minutes</option>
+        <option value="60">60 Minutes</option>
+      </select>
+    </div>
+    <button id="add-url" class="btn-primary">
+      <span>+</span> Add Page
+    </button>
+  </div>
+
+  <div class="topics-header">
+    <h2>Active Pages</h2>
+    <span id="topic-count" class="topic-count">0 pages</span>
+  </div>
+
+  <div id="url-list-container">
+    <!-- URLs will be dynamically added here -->
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
